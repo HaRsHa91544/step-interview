@@ -1,0 +1,35 @@
+Saddle Point in a Matrix
+
+1. Problem Statement
+
+Clearly describe the problem given to the candidate.
+
+Given a matrix of size M × N, find all saddle points in the matrix.
+
+A saddle point is an element that is:
+
+The smallest element in its row.
+
+The largest element in its column.
+
+If no such element exists, report that no saddle point is present.
+
+2. Example
+
+Input:
+
+1  2  3
+4  5  6
+7  8  9
+
+Output:
+
+7
+
+Explanation:
+
+7 is the smallest element in the third row.
+
+7 is the largest element in the first column.
+
+Therefore, 7 is a saddle point.
