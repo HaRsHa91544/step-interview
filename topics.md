@@ -94,9 +94,6 @@
 2. HCF (Highest Common Factor).
 3. Divisibility rules.
 4. Prime and composite numbers.
-5. Boolean algebra.
-6. Simplification of Boolean expressions.
-7. Truth tables.
 
 ## **10. Matrix and Mathematical Patterns**
 
